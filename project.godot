@@ -1,0 +1,26 @@
+; Godot 项目配置
+; 【第一次打开后要做的事】把下面 config/features 里的版本号改成你实际安装的 Godot 版本，
+; 例如装的是 4.5 就写 PackedStringArray("4.5", "GL Compatibility")，然后提交一次。
+; 团队两人必须用同一个版本，见 docs/rules.md 第 1 节。
+
+config_version=5
+
+[application]
+
+config/name="课程游戏"
+config/description="课程作业：两人协作开发的 2D 小游戏"
+run/main_scene="res://scenes/character_demo.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1152
+window/size/viewport_height=648
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(1, 1, 1, 1)

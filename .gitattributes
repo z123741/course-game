@@ -1,0 +1,26 @@
+# 统一换行符：仓库内一律 LF，Windows 上也不会出现整文件 diff
+* text=auto eol=lf
+
+*.gd     text eol=lf
+*.tscn   text eol=lf
+*.tres   text eol=lf
+*.godot  text eol=lf
+*.cfg    text eol=lf
+*.md     text eol=lf
+*.sh     text eol=lf
+*.ps1    text eol=crlf
+
+# 二进制资源：让 git 不尝试合并、不做文本 diff
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.ogg  binary
+*.wav  binary
+*.mp3  binary
+*.ttf  binary
+*.otf  binary
+
+# 场景/资源按文本 diff，冲突时能看清改了哪几行
+*.tscn diff
+*.tres diff
