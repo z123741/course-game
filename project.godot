@@ -1,7 +1,6 @@
 ; Godot 项目配置
-; 【第一次打开后要做的事】把下面 config/features 里的版本号改成你实际安装的 Godot 版本，
-; 例如装的是 4.5 就写 PackedStringArray("4.5", "GL Compatibility")，然后提交一次。
-; 团队两人必须用同一个版本，见 docs/rules.md 第 1 节。
+; 引擎版本已锁定为 4.7.2 标准版，见 README 与 docs/rules.md 第 1 节。
+; 升级引擎需两人同步：改 config/features 版本号 → 两人都更新 → 都跑通 → 一起提交。
 
 config_version=5
 
@@ -9,8 +8,8 @@ config_version=5
 
 config/name="课程游戏"
 config/description="课程作业：两人协作开发的 2D 小游戏"
-run/main_scene="res://scenes/character_demo.tscn"
-config/features=PackedStringArray("4.3", "GL Compatibility")
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [display]
 
